@@ -3,6 +3,6 @@
 :house_with_garden: [[Home]]
 ---
 ## :books: Research  
-[[Notes]]  
+[[Research]]  
 [[Related Work]]  
 [[Related Resources]]
