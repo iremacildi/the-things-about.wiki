@@ -4,5 +4,5 @@
 ---
 ## :books: Research  
 [[Notes]]  
-[[Related Works]]  
+[[Related Work]]  
 [[Related Resources]]
