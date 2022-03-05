@@ -1,6 +1,6 @@
 The resources I have used during my research are presented below.
 
-Related Resources about Linked Data  
+Related Resources for Linked Data  
 --
 [1] C. Bizer, T. Heath, and T. Berners-Lee, “Linked Data - the story so far,” Int. J. Semant. Web Inf. Syst., vol. 5, no. 3, pp. 1–22, 2009.  
 [2] “Linked Data,” www.w3.org. [Online]. https://www.w3.org/DesignIssues/LinkedD ata.html. [Accessed: 01-May-2021].  
@@ -15,7 +15,7 @@ Related Resources about Linked Data
 [10] D. Allemang and J. Hendler, Semantic web for the working ontologist: Effective modeling in rdfs and owl, 2nd ed. Morgan Kaufmann, 2014.  
 [11] H. N. Firmino and A. A. Baptista, “Making sense of a flat list of terms into Linked Open Data SKOS vocabularies,” Inf. Serv. Use, vol. 33, no. 2, pp. 73–75, 2013.  
 
-Related Resources about MIT Solid Project    
+Related Resources for MIT Solid Project    
 --
 [1] Mit.edu [Online]. https://solid.mit.edu/.  
 [2] “Re-decentralizing the Web, for good this time,” Verborgh.org, [Online]. https://ruben.verborgh.org/articles/redecent ralizing-the-web/.  
