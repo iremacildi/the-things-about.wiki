@@ -6,3 +6,16 @@
 [[Research]]  
 [[Related Work]]  
 [[Related Resources]]
+
+## :interrobang: Requirements  
+[[Preliminary Requirements List]]  
+[[Requirements Elicitation]]  
+[[Requirements List]]  
+[[Scenarios]]
+
+## :woman_artist: Design
+[[Mockups]]  
+[[Use Case Diagram]]  
+[[Class Diagram]]  
+[[Sequence Diagram]]  
+[[Architecture]]  
