@@ -12,7 +12,7 @@ The World-Wide Web has been invented in the late 20th century by Sir Tim Berners
 
 ### What is Decentralized Web
 
-In today's world, unfortunately, the web is still centralized. We all have to provide our personal data to be able to use an online application. If a person wants to listen music by using online platform, we should give our personal information and the platform keeps our music data, our custom lists on its own. So, this structure make it impossible to change to another platform because we use all of our data such as our favorite songs, playlists, history etc. This is how centralized web works. The data, even almost the web itself is on few companies. But if we would keep our own data and there would be a standard for every web application, we could easily change the tools by providing access for our data for the new application. 
+In today's world, unfortunately, the web is still centralized. We all have to provide our personal data to be able to use an online application. If a person wants to listen to music by using an online platform, we should give our personal information and the platform keeps our music data, our playlists on its own. So, this structure makes it impossible to change to another platform because we use all of our data such as our favorite songs, playlists, history, etc. This is how a centralized web works. The data, even almost the web itself is on a few companies. But if we would keep our own data and there would be a standard for every web application, we could easily change the tools by providing access to our data for the new application. 
 
 ### Linked Data
 
