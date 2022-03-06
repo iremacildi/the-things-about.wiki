@@ -6,4 +6,11 @@ This section is a summary of my previous works on Linked Data and MIT Solid Proj
 :open_book: [Resources](https://github.com/iremacildi/BOUN-SWE599/wiki/Related-Resources)  
 
 ---
-The World-Wide Web has been invented in the early 20th century by Sir Tim Berners-Lee. The main goal was sharing data without constraints such as sharing human knowledge with anyone. In the beginning, it was used for sharing data only on web pages, but the dream was to build a structure that links data from different sources by using relations. So anyone or any computer could have reached any kind of information by navigating through resources, and found answers for almost all kinds of questions. 
+### About Web
+
+The World-Wide Web has been invented in the early 20th century by Sir Tim Berners-Lee. The main goal was sharing data without constraints such as sharing human knowledge with anyone. In the beginning, it was used for sharing data only on web pages, but the dream was to build a structure that links data from different sources by using relations. So anyone or any computer could have reached any kind of information by navigating through resources by using relations or in other words 'links', and would find answers for almost all kinds of questions. Even though it was not called with this name then, this structure is named as 'decentralized web' now because the data could be found anywhere, any source. However, currently, the data have owners who can be called 'tech giants'. On the other hand, we know that web can be decentralized again because it has been built with this perspective. 
+
+### What is Decentralized Web
+
+
+ 
