@@ -1,4 +1,4 @@
-This section is a summary of my previous works on Linked Data and MIT Solid Projects. These works form the basis of the project. You can also reach the original versions of the papers by using the links below.  
+This section is a summary of my previous works as term papers on Linked Data and MIT Solid Projects. These works form the basis of the project. You can also reach the original versions of the papers by using the links below.  
 
 [SWE577-Paper-2021S.pdf](https://github.com/iremacildi/BOUN-SWE599/files/8191242/SWE577-Paper-2021S-ACILDIDEMIR-IREM.pdf)  
 [SWE578-Paper-2021F.pdf](https://github.com/iremacildi/BOUN-SWE599/files/8191246/SWE578-Paper-2021F-ACILDIDEMIR-IREM.pdf)  
