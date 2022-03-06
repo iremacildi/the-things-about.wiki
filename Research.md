@@ -36,7 +36,18 @@ The rules he described are below.
 * Include links to other URIs, so that they can discover more things  
 
 ![graph](https://user-images.githubusercontent.com/6725424/156945160-dd927cda-3d00-477e-945f-76ce1d58ebc6.png)  
-###### Linked Data graph representation.
+###### Linked Data graph representation.  
 
+Some of the terms about Linked Data can be found below to understand the structure behind.  
+
+* RDF  
+
+* Vocabularies  
+
+* Ontologies  
+
+* SPARQL  
+
+* JSON-LD
 
  
