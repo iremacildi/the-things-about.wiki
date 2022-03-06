@@ -28,13 +28,13 @@ Solid is the abbreviation form of Social Linked Data. It is a set of rules and s
 
 A web page keeps the data and its data is understandable for humans. We see a link on a web page and click on it to direct us to another page, and we can easily understand how those pages and information are related to each other. However, computers cannot understand the relation between these unstructured big data stack which is kept in different kinds of format. For example, when we want to learn what is HTTP Protocol, we can find an HTML page for this information, and probably this page would be mentioning Tim Berners-Lee as well. On the other hand, we can search for information about Tim Berners-Lee and we find on that page The Queen’s College which is the school Tim Berners-Lee graduated from. A human can build a relationship between this information. However, do computers know what kind of relationship is there, between HTTP Protocol and The Queen’s College? If we ask ‘Where did the HTTP inventor graduate from?’ to the computer, would it find an answer if it is never asked before on any HTML page? Without Linked Data, the answer would be probably ‘no’, but now the answer is definitely ‘yes’. Briefly, the terminology of Linked Data is about creating relationships between data on the web in order to make the data understandable to computers. 
 
-Linked Data idea is also designed and shared by Sir Tim Berners-Lee. The idea is to create a global information repository. The rules he described are below.
-
-1. Use URIs as names for things
-2. Use HTTP URIs so that people can look up those names
-3. When someone looks up a URI, provide useful information, using the standards (RDF, SPARQL)
-4. Include links to other URIs, so that they can discover more things
-
+Linked Data idea is also designed and shared by Sir Tim Berners-Lee. The idea is to create a global information repository. The rules he described are below. 
+* Use URIs as names for things
+* Use HTTP URIs so that people can look up those names
+* When someone looks up a URI, provide useful information, using the standards (RDF, SPARQL)
+* Include links to other URIs, so that they can discover more things
+![graph](https://user-images.githubusercontent.com/6725424/156945038-a4c6c875-74cf-4f55-ad5d-609c1bb413ee.png)
+###### Linked Data graph representation.
 
 
  
