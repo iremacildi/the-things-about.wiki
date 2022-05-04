@@ -7,7 +7,9 @@
 `pip -h (check if pip is installed)`  
 `pip install virtualenv`  
 `virtualenv thethingsabout-env`  
-`source thethingsabout-env/bin/activate`
+`source thethingsabout-env/bin/activate`  
+* Install Flask  
+`pip install Flask`
 
 ☁️ AWS
 
