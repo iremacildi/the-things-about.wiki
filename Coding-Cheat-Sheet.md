@@ -4,6 +4,8 @@
 * Run React App  
 `npm run build`  
 `npm start`
+* Install Material UI  
+`npm install @mui/material @emotion/react @emotion/styled`
 
 🐍 Python & FLASK  
 * Create Environment  
