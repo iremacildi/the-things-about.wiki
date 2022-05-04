@@ -1,6 +1,9 @@
 ⚛ REACT  
 * Create React App   
 `run 'npx create-react-app the-things-about' in VS Code terminal`
+* Run React App  
+`npm run build`  
+`npm start`
 
 🐍 Python & FLASK  
 * Create Environment  
