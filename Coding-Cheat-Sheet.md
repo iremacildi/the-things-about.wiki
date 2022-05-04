@@ -10,6 +10,10 @@
 `source thethingsabout-env/bin/activate`  
 * Install Flask  
 `pip install Flask`
+* Run Flask App  
+`export FLASK_APP=app`  
+`export FLASK_ENV=development`  
+`flask run`
 
 ☁️ AWS
 
