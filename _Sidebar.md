@@ -20,3 +20,4 @@
 [[Class Diagram]]  
 [[Sequence Diagrams]]  
 [[Architecture]]  
+[[Sample Solid Documents]]
