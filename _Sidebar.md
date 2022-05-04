@@ -18,5 +18,5 @@
 [[Mockups]]  
 [[Use Case Diagram]]  
 [[Class Diagram]]  
-[[Sequence Diagram]]  
+[[Sequence Diagrams]]  
 [[Architecture]]  
