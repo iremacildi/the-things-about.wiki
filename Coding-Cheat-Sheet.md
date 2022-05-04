@@ -6,8 +6,8 @@
 * Create Environment  
 `pip -h (check if pip is installed)`  
 `pip install virtualenv`  
-`virtualenv thethingsabout`  
-`source thethingsabout/bin/activate`
+`virtualenv thethingsabout-env`  
+`source thethingsabout-env/bin/activate`
 
 ☁️ AWS
 
