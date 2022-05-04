@@ -5,7 +5,8 @@
 ## :books: Research  
 [[Research]]  
 [[Related Work]]  
-[[Related Resources]]
+[[Related Resources]]  
+[[Coding Cheat Sheet]]
 
 ## :interrobang: Requirements  
 [[Preliminary Requirements List]]  
